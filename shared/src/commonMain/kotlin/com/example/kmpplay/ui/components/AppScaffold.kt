@@ -12,7 +12,7 @@ import androidx.compose.ui.graphics.RectangleShape
 
 
 @Composable
-fun Content(
+fun AppScaffold(
     onMenuClick: () -> Unit,
     content: @Composable ((PaddingValues) -> Unit) = {},
 ) {

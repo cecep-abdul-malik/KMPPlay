@@ -8,7 +8,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.kmpplay.ui.components.Content
+import com.example.kmpplay.ui.components.AppScaffold
 import com.example.kmpplay.ui.components.Sidebar
 
 
@@ -17,7 +17,7 @@ import com.example.kmpplay.ui.components.Sidebar
 fun App() {
     MaterialTheme(darkColorScheme()) {
         AppShell(::Sidebar) { onMenuClick ->
-            Content(onMenuClick = onMenuClick) @Composable { paddingValues ->
+            AppScaffold(onMenuClick = onMenuClick) @Composable { paddingValues ->
                 Column(
                     modifier = Modifier.padding(paddingValues)
                 ) {
