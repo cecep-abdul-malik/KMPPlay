@@ -15,7 +15,7 @@ import androidx.compose.ui.graphics.RectangleShape
 
 
 @Composable
-fun ChatScreen(
+fun ConversationScreen(
     onMenuClick: () -> Unit,
 ) {
     Scaffold(
